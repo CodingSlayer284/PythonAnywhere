@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+body{
+            background-color: #000716;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            user-select: none;
+        }
+        div{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        h1{
+            color: azure;
+            font-family: "Open sans";
+        }
+        p{
+            color: azure;
+            font-family: "Open sans";
+        }
+
+        input, button{
+            background: transparent;
+            color: azure;
+            border: 2px solid rgba(255, 255, 255, 0.244);
+            border-radius: 16px;
+            padding: 10px 20px 10px 20px;
+            font-size: 1.1rem;
+            font-family: "Open sans";
+            transition: 250ms;
+        }
+        button{cursor: pointer;}
+        input:focus{
+            outline: none;
+        }
+        button:hover, input:hover, input:focus{
+            border-color: rgba(240, 255, 255, 0.761);
+        }

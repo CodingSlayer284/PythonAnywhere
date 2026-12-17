@@ -3,29 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/style.css">
     <title>{{title}}</title>
 </head>
 <body>
     <div>
         <h1>{{msg}}</h1>
+        <form method="post">
+            <input type="number" name="ageinput" placeholder="Enter a number..." required>
+            <button type="submit">Send</button>
+        </form>
+        {% if rep == "true" %}
+        <p>Congratulations, you've got it!</p>
+        {% elif rep == "false" %}
+        <p>Nope, try again</p>
+        {% endif %}
     </div>
-    <style>
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
-</style>
-    <style>
-        
-        body{
-            background-color: #000716;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            user-select: none;
-        }
-        h1{
-            color: azure;
-            font-family: "Open sans";
-        }
-    </style>
 </body>
 </html>
