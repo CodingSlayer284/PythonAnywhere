@@ -16,10 +16,8 @@ def index():
     if request.method == "POST" and "ageinput" in request.form:
         if request.form.get("ageinput") == os.getenv("NUMBER"):
             response = "true"
-            return redirect("/")
         else:
              response = "false"
-             return redirect("/")
     return render_template("index.html", msg=msg, title=title, rep=response)
 
 if __name__ == "__main__":
