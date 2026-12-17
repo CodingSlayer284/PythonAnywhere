@@ -10,6 +10,7 @@ app.secret_key = os.getenv("SECRET_KEY")
 
 @app.route("/", methods=["GET", "POST"])
 def index():
+    session.permanent = False
     msg="Hello, find the correct number! (0 - 50)"
     title="PythonAnywhere test"
     if request.method == "POST" and "ageinput" in request.form:
