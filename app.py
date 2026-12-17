@@ -9,4 +9,4 @@ def index():
     return render_template('index.html', msg=msg, title=title)
 
 if __name__ == "__main__":
-    app.run()
+    app.run(debug=True)
